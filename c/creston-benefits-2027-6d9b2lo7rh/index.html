@@ -40,7 +40,7 @@ nav.toc .scroller{display:flex;gap:6px;overflow-x:auto;padding:10px 16px;max-wid
 nav.toc a{white-space:nowrap;font-size:.9rem;font-weight:600;text-decoration:none;padding:6px 12px;border-radius:999px;background:var(--pale);color:var(--forest)}
 nav.toc a:hover{background:var(--forest);color:var(--white)}
 /* sections */
-section{padding:34px 0 8px}
+section{padding:34px 0 8px;scroll-margin-top:64px}
 .opener{background:var(--forest);color:var(--white);border-radius:12px;padding:18px 20px;margin-bottom:18px;border-left:8px solid var(--rust)}
 .opener .num{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#C9D6CD}
 .opener h2{color:var(--white);font-size:clamp(1.6rem,5vw,2.1rem);margin-top:4px}
@@ -105,7 +105,7 @@ footer .brand img{height:42px;width:auto;background:var(--white);border-radius:8
 </header>
 
 <nav class="toc" aria-label="Guide sections"><div class="scroller">
-  <a href="#welcome">Welcome</a><a href="#eligibility">Eligibility</a><a href="#medical">Medical plans</a><a href="#cost">What you pay</a><a href="#spouse">Spouse rule</a><a href="#optout">Opt-out</a><a href="#hsa">HSA</a><a href="#dental">Dental</a><a href="#vision">Vision</a><a href="#life">Life &amp; disability</a><a href="#enroll">How to enroll</a><a href="#contacts">Contacts</a><a href="#faq">FAQ</a><a href="#notices">Notices</a>
+  <a href="#welcome">Welcome</a><a href="#eligibility">Eligibility</a><a href="#medical">Medical plans</a><a href="#cost">What you pay</a><a href="#spouse">Spouse rule</a><a href="#optout">Opt-out</a><a href="#hsa">HSA</a><a href="#dental">Dental</a><a href="#vision">Vision</a><a href="#life">Life &amp; disability</a><a href="#enroll">How to enroll</a><a href="#ph-resources">Priority Health</a><a href="#contacts">Contacts</a><a href="#faq">FAQ</a><a href="#notices">Notices</a>
 </div></nav>
 
 <main class="wrap">
@@ -119,7 +119,7 @@ footer .brand img{height:42px;width:auto;background:var(--white);border-radius:8
   <div class="grid">
     <div class="card rust"><span class="tag">New</span><h3>Group medical through Priority Health</h3><p>Starting January 1, 2027, you get two medical choices on Priority Health&rsquo;s full network: an HSA plan (the S40) and a traditional copay plan (the S30). Because you live outside the West Michigan Partners area, this guide is the one for you.</p></div>
     <div class="card rust"><span class="tag">New</span><h3>A Health Savings Account</h3><p>Choose the S40 and you can open an HSA and save for medical costs tax-free, straight from your paycheck.</p></div>
-    <div class="card forest"><span class="tag">Your cost is set</span><h3>Simple, flat prices</h3><p>The S40 costs <b>$250 a month</b> for just you or <b>$750</b> for you plus family. The S30 costs <b>$300</b> or <b>$850</b>. Creston pays the rest, and your share comes out before taxes.</p></div>
+    <div class="card forest"><span class="tag">Your cost is set</span><h3>Simple, flat prices</h3><p>The S40 costs <b>$115.38 per paycheck</b> ($250 a month) for just you or <b>$346.15</b> ($750 a month) for you plus family. The S30 costs <b>$138.46</b> ($300 a month) or <b>$392.31</b> ($850 a month). Creston pays the rest, and your share comes out before taxes.</p></div>
     <div class="card forest"><span class="tag">New</span><h3>$30 opt-out payment</h3><p>If you decide not to take Creston&rsquo;s medical coverage, you can choose $30 per paycheck (taxable pay) instead.</p></div>
     <div class="card"><span class="tag">Continuing</span><h3>Dental, vision, life and disability</h3><p>These stay with Principal, including vision with the LightCare benefit for sunglasses or blue-light glasses.</p></div>
   </div>
@@ -431,10 +431,29 @@ footer .brand img{height:42px;width:auto;background:var(--white);border-radius:8
   <p>Employee Navigator is Creston&rsquo;s online benefits enrollment system. Log in to review your benefits, add dependents, update beneficiaries and make changes after a qualifying life event. Need help logging in? Ask Tom or Ken, or contact Creston HR.</p>
 </section>
 
-<section id="contacts">
-  <div class="opener"><span class="num">12 &middot; Who to call</span><h2>Important Contacts</h2></div>
+
+<section id="ph-resources">
+  <div class="opener"><span class="num">12 &middot; After you enroll</span><h2>Priority Health Resources</h2></div>
+  <p>Once your medical coverage starts on January 1, 2027, these are the official Priority Health tools you&rsquo;ll use. Bookmark them now so they&rsquo;re ready.</p>
   <div class="contacts">
-    <div class="card forest"><span class="tag">Medical</span><h3 style="margin-top:.3rem">Priority Health</h3><p><a href="https://www.priorityhealth.com">PriorityHealth.com</a><br>Call the number on the back of your ID card</p></div>
+    <div class="card forest"><span class="tag">Your account</span><h3 style="margin-top:.3rem">Sign in or create a member account</h3>
+      <p><a href="https://www.priorityhealth.com/login">Sign in or create a Priority Health member account</a>. Use it to see your ID card, claims, spending and plan documents.</p>
+      <p>Priority Health is moving the member portal to a new system on January 1, 2027. There&rsquo;s nothing you need to do now; they&rsquo;ll walk you through creating the new account when it&rsquo;s time. Read <a href="https://www.priorityhealth.com/member/member-account">what&rsquo;s changing with the Priority Health Member Portal</a>.</p></div>
+    <div class="card forest"><span class="tag">On your phone</span><h3 style="margin-top:.3rem">Download the Priority Health member app</h3>
+      <p>The official app is listed as <b>Priority Health Member Portal</b>, published by Priority Health. Use it to view your ID card, find in-network doctors, check claims and track spending.</p>
+      <p><a href="https://apps.apple.com/us/app/priority-health-member-portal/id1460597455">Download the Priority Health Member Portal app from the App Store</a><br>
+      <a href="https://play.google.com/store/apps/details?id=com.priorityhealth.memberportal">Download the Priority Health Member Portal app from Google Play</a></p></div>
+    <div class="card forest"><span class="tag">Doctors and hospitals</span><h3 style="margin-top:.3rem">Find a doctor</h3>
+      <p>To see doctors on the full Priority Health network, do not choose West MI Partners (that&rsquo;s a different, tiered network). Choose your full-network Priority Health plan so results show the full network, with no tiers. <a href="https://www.priorityhealth.com/member/getting-care/find-a-doctor">Use Priority Health&rsquo;s Find a Doctor tool</a>. You can search without an account by entering your location, then choosing your plan under All plans. After you have a member account, log in and the tool will fill in your plan for you.</p></div>
+    <div class="card rust"><span class="tag">Customer Service</span><h3 style="margin-top:.3rem">Call Priority Health</h3>
+      <p>For employer group plans like Creston&rsquo;s, call <a href="tel:+18004465674">800-446-5674</a> (TTY 711). Hours are Monday through Thursday 7:30 a.m. to 7 p.m., Friday 9 a.m. to 5 p.m., and Saturday 8:30 a.m. to noon. You can also call the number on the back of your ID card. See <a href="https://www.priorityhealth.com/member/contact-us">Priority Health member contact and Customer Service</a>.</p></div>
+  </div>
+</section>
+
+<section id="contacts">
+  <div class="opener"><span class="num">13 &middot; Who to call</span><h2>Important Contacts</h2></div>
+  <div class="contacts">
+    <div class="card forest"><span class="tag">Medical</span><h3 style="margin-top:.3rem">Priority Health</h3><p><a href="https://www.priorityhealth.com">PriorityHealth.com</a><br>Group Customer Service: <a href="tel:+18004465674">800-446-5674</a> (TTY 711)<br>See <a href="#ph-resources">Priority Health resources</a> for the member app, Find a Doctor and your account</p></div>
     <div class="card forest"><span class="tag">Dental, life &amp; disability</span><h3 style="margin-top:.3rem">Principal</h3><p><a href="https://www.principal.com">principal.com</a><br>Find a dentist at principal.com</p></div>
     <div class="card forest"><span class="tag">Vision</span><h3 style="margin-top:.3rem">VSP (through Principal)</h3><p><a href="https://www.vsp.com">vsp.com</a><br>VSP Choice network</p></div>
     <div class="card forest"><span class="tag">Online enrollment</span><h3 style="margin-top:.3rem">Employee Navigator</h3><p>Online enrollment and benefit details</p></div>
@@ -453,7 +472,7 @@ footer .brand img{height:42px;width:auto;background:var(--white);border-radius:8
 </section>
 
 <section id="faq" class="faq">
-  <div class="opener"><span class="num">13 &middot; Quick answers</span><h2>Frequently Asked Questions</h2></div>
+  <div class="opener"><span class="num">14 &middot; Quick answers</span><h2>Frequently Asked Questions</h2></div>
   <details open><summary>When does my medical coverage start?</summary><p>January 1, 2027, if you enroll by December 11, 2026. New hires start on day 31 after their hire date.</p></details>
   <details><summary>Which medical plan should I choose?</summary><p>The S40 has the lowest paycheck cost and lets you save in an HSA. The S30 costs a little more per paycheck but has copays for visits and prescriptions and a lower deductible. Tom or Ken can walk through both with you.</p></details>
   <details><summary>Why do I only see two medical plans?</summary><p>Your home address decides which plans you see. Because you live outside the West Michigan Partners counties, you see the S40 and S30 on the full Priority Health network. Priority Health only allows full-network plans for employees who live outside those counties. Employees who live inside them have their own guide.</p></details>
@@ -473,7 +492,7 @@ footer .brand img{height:42px;width:auto;background:var(--white);border-radius:8
 </section>
 
 <section id="notices">
-  <div class="opener"><span class="num">14 &middot; Your rights under federal law</span><h2>Required Notices</h2></div>
+  <div class="opener"><span class="num">15 &middot; Your rights under federal law</span><h2>Required Notices</h2></div>
   <p>These are short summaries of notices that apply to Creston&rsquo;s medical plan. The full notices are part of your enrollment materials in Employee Navigator, and Creston HR can give you a copy any time.</p>
   <details><summary>Special enrollment rights (HIPAA)</summary><p>If you decline medical coverage because you have other health coverage, you may be able to enroll yourself and your dependents later if that other coverage ends (or the employer stops contributing to it). You must ask within 30 days. The same 30 days apply when you have a new dependent through marriage, birth, adoption or placement for adoption. If you or a dependent loses Medicaid or CHIP coverage, or becomes eligible for a state premium assistance subsidy, you have 60 days to ask. Contact Creston HR to request special enrollment.</p></details>
   <details><summary>Women&rsquo;s Health and Cancer Rights Act</summary><p>If you have had or are going to have a mastectomy, your plan covers all stages of reconstruction of the breast on which the mastectomy was performed, surgery and reconstruction of the other breast to produce a symmetrical appearance, prostheses, and treatment of physical complications of the mastectomy, including lymphedema. These benefits carry the same deductibles and coinsurance as other medical and surgical benefits under your plan.</p></details>
@@ -481,7 +500,7 @@ footer .brand img{height:42px;width:auto;background:var(--white);border-radius:8
   <details><summary>Premium assistance under Medicaid and CHIP</summary><p>If you or your children are eligible for Medicaid or CHIP and you are eligible for health coverage from Creston, your state may have a premium assistance program that can help pay for coverage. The U.S. Department of Labor&rsquo;s CHIP notice, with the current list of participating states and contacts, is included with your enrollment materials. Questions? Contact Creston HR.</p></details>
   <details><summary>Health Insurance Marketplace coverage options</summary><p>The Marketplace notice from the U.S. Department of Labor is included with your enrollment materials. If you shop for coverage in the Marketplace, it explains what you may need to know about Creston&rsquo;s coverage. Learn more at <a href="https://www.healthcare.gov">HealthCare.gov</a>.</p></details>
   <details><summary>Summary of Benefits and Coverage (SBC)</summary><p>Priority Health provides a Summary of Benefits and Coverage for each plan option. For you, that&rsquo;s the PriorityHSA HMO Silver S40 (full network) and the PriorityHMO Silver S30 (full network). The SBCs for your plans are in Employee Navigator with your enrollment materials. You can also ask Creston HR for a free paper copy at any time, and it will be provided within 7 business days.</p></details>
-  <details><summary>COBRA continuation coverage</summary><p>If you lose coverage because of a qualifying event, such as leaving Creston or reduced hours, you and your covered family members may be able to continue coverage temporarily under COBRA. Insight Benefits, a Grand Rapids benefits administrator, handles COBRA for Creston, so you will get your COBRA paperwork from them. Tell Creston HR within 60 days if a qualifying event happens, such as a divorce or a child losing dependent status.</p></details>
+  <details><summary>COBRA continuation coverage</summary><p>If you lose coverage because of a qualifying event, such as leaving Creston or reduced hours, you and your covered family members may be able to continue coverage temporarily under COBRA. Insight Benefits, a Grand Rapids benefits administrator, handles COBRA for Creston, so you will get your COBRA paperwork from them. Creston&rsquo;s Employee Navigator account sends qualifying-event information to Insight directly. Tell Creston HR within 60 days if a qualifying event happens, such as a divorce or a child losing dependent status.</p></details>
 </section>
 
 </main>
