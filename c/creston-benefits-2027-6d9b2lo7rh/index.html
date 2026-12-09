@@ -82,6 +82,8 @@ footer .brand{display:flex;align-items:center;gap:12px;margin-bottom:8px}
 footer .brand img{height:42px;width:auto;background:var(--white);border-radius:8px;padding:4px}
 .contacts{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 @media (max-width:520px){body{font-size:16px}th,td{padding:8px 8px;font-size:.9rem}.opener{padding:14px 14px}.card{padding:14px}.logo-card img{height:40px}}
+table.sp th,table.sp td{text-align:left}table.sp thead th{vertical-align:bottom}
+@media (max-width:520px){table.sp th,table.sp td{padding:7px 6px}}
 @media print{nav.toc{display:none}section{page-break-inside:avoid}}
 </style>
 </head>
@@ -258,10 +260,44 @@ footer .brand img{height:42px;width:auto;background:var(--white);border-radius:8
     <thead><tr><th>Your situation</th><th>You pay</th></tr></thead>
     <tbody>
       <tr><th scope="row">Spouse not employed, or spouse&rsquo;s employer offers nothing</th><td>The normal Creston employee contribution for your coverage level (the couple or family rate)</td></tr>
-      <tr><th scope="row">Spouse offered insurance, and enrolling only with you</th><td>The single rate plus the spouse&rsquo;s actual premium</td></tr>
+      <tr><th scope="row">Spouse offered insurance, and enrolling only with you</th><td>Your single rate plus your spouse&rsquo;s actual premium, but never less than the regular couple rate</td></tr>
       <tr><th scope="row">Spouse offered insurance, and you also cover children</th><td>The couple or family rate for yourself and the children, plus the spouse&rsquo;s actual premium</td></tr>
     </tbody></table></div>
   <p>The spouse&rsquo;s actual premium is the Priority Health premium for that spouse.</p>
+  <h3>If your spouse has insurance at work</h3>
+  <p>If your spouse can get health insurance at their job, it&rsquo;s usually cheaper for them to stay on it. If they join our plan instead, here&rsquo;s what you pay per paycheck for you + spouse:</p>
+  <div class="tw"><table class="sp">
+    <thead><tr><th scope="col">Spouse age</th><th scope="col">S40</th><th scope="col">S30</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Under 39</th><td class="money">$346.15</td><td class="money">$392.31</td></tr>
+      <tr><th scope="row">39</th><td class="money">$348.42</td><td class="money">$392.31</td></tr>
+      <tr><th scope="row">40</th><td class="money">$351.37</td><td class="money">$392.31</td></tr>
+      <tr><th scope="row">41</th><td class="money">$355.80</td><td class="money">$392.31</td></tr>
+      <tr><th scope="row">42</th><td class="money">$360.05</td><td class="money">$392.42</td></tr>
+      <tr><th scope="row">43</th><td class="money">$365.96</td><td class="money">$398.55</td></tr>
+      <tr><th scope="row">44</th><td class="money">$373.34</td><td class="money">$406.22</td></tr>
+      <tr><th scope="row">45</th><td class="money">$382.02</td><td class="money">$415.23</td></tr>
+      <tr><th scope="row">46</th><td class="money">$392.36</td><td class="money">$425.96</td></tr>
+      <tr><th scope="row">47</th><td class="money">$404.00</td><td class="money">$438.04</td></tr>
+      <tr><th scope="row">48</th><td class="money">$417.29</td><td class="money">$451.84</td></tr>
+      <tr><th scope="row">49</th><td class="money">$430.40</td><td class="money">$465.45</td></tr>
+      <tr><th scope="row">50</th><td class="money">$445.17</td><td class="money">$480.78</td></tr>
+      <tr><th scope="row">51</th><td class="money">$459.76</td><td class="money">$495.92</td></tr>
+      <tr><th scope="row">52</th><td class="money">$475.83</td><td class="money">$512.60</td></tr>
+      <tr><th scope="row">53</th><td class="money">$492.07</td><td class="money">$529.46</td></tr>
+      <tr><th scope="row">54</th><td class="money">$509.62</td><td class="money">$547.67</td></tr>
+      <tr><th scope="row">55</th><td class="money">$527.16</td><td class="money">$565.88</td></tr>
+      <tr><th scope="row">56</th><td class="money">$546.18</td><td class="money">$585.62</td></tr>
+      <tr><th scope="row">57</th><td class="money">$565.38</td><td class="money">$605.56</td></tr>
+      <tr><th scope="row">58</th><td class="money">$585.88</td><td class="money">$626.83</td></tr>
+      <tr><th scope="row">59</th><td class="money">$596.04</td><td class="money">$637.37</td></tr>
+      <tr><th scope="row">60</th><td class="money">$616.53</td><td class="money">$658.65</td></tr>
+      <tr><th scope="row">61</th><td class="money">$634.26</td><td class="money">$677.05</td></tr>
+      <tr><th scope="row">62</th><td class="money">$645.89</td><td class="money">$689.12</td></tr>
+      <tr><th scope="row">63</th><td class="money">$660.48</td><td class="money">$704.27</td></tr>
+      <tr><th scope="row">64+</th><td class="money">$669.34</td><td class="money">$713.46</td></tr>
+    </tbody></table></div>
+  <p>Covering kids too? Creston HR can give you your exact price.</p>
   <h3>Verification</h3>
   <ul class="clean">
     <li>Every employee enrolling a spouse completes the Spousal Surcharge Affidavit each open enrollment and at any mid-year enrollment. You complete it in Employee Navigator.</li>
